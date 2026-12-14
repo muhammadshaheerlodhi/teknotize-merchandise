@@ -27,10 +27,12 @@
     },
     "trending_drops": {
       "type": "trending-drops",
+      "disabled": true,
       "settings": {
         "eyebrow": "Fan Favorites",
         "heading": "Top Trending Drops",
         "subheading": "The hoodies and tees fans are copping right now.",
+        "collection": "",
         "products_to_show": 6,
         "button_label": "Shop All Products",
         "button_link": "/collections/all"
@@ -452,7 +454,8 @@
             "role": "Athlete · Custom Tee",
             "quote": "",
             "rating": 5,
-            "store_link": ""
+            "store_link": "",
+            "initials": ""
           }
         },
         "r2": {
@@ -462,7 +465,8 @@
             "role": "Athlete · Fleece Drop",
             "quote": "",
             "rating": 5,
-            "store_link": ""
+            "store_link": "",
+            "initials": ""
           }
         },
         "r3": {
@@ -472,7 +476,8 @@
             "role": "Athlete · Athlete Merch",
             "quote": "",
             "rating": 5,
-            "store_link": ""
+            "store_link": "",
+            "initials": ""
           }
         },
         "r4": {
@@ -482,7 +487,8 @@
             "role": "Athlete · Story Repost",
             "quote": "",
             "rating": 5,
-            "store_link": ""
+            "store_link": "",
+            "initials": ""
           }
         },
         "r5": {
@@ -492,7 +498,8 @@
             "role": "Athlete · Fan Gear",
             "quote": "",
             "rating": 5,
-            "store_link": ""
+            "store_link": "",
+            "initials": ""
           }
         }
       },
